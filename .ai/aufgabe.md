@@ -97,7 +97,7 @@ Mindestens abzubildende Fachklassen (gelten themenübergreifend, für D relevant
 ## Lieferumfang (Abschnitt 5)
 
 1. 10–12 UML-Modelle (mit geeignetem Editor erstellt)
-2. Kurze Online-Projektdoku (z. B. **Notion-Board**): Modellannahmen, zusätzliches Domänenwissen,
+2. Kurze Online-Projektdoku (Lastenheft nennt z. B. Notion-Board; wir machen das vorerst im Repo): Modellannahmen, zusätzliches Domänenwissen,
    **KI-Einsatz zur Erläuterung der Fachlichkeit**, Design-Entscheidungen, Nachvollziehbarkeit, Reflexion
 3. Abschlusspräsentation der Modelle und des Projektvorgehens am **06.02.2027**
 

@@ -11,7 +11,7 @@ Dieser Ordner ist die zentrale Wissensbasis für das Projekt – für uns und f�
 | Dozent | Prof. Dr. Christian Kruse |
 | Aufgabe | UML-Modelle für eine Autovermietung (Lastenheft v0.6) |
 | Themenbereich | **D: Schadensmanagement / Aufbereitung** (vorgegeben) |
-| Team | 3 Personen |
+| Team | Jan, Fabian, Yannick |
 | Kickoff | 04.12.2026 |
 | Abgabe + Präsentation | **06.02.2027** (letzte Veranstaltung) |
 | KI-Nutzung | erlaubt – muss dokumentiert werden |
@@ -26,11 +26,25 @@ Dieser Ordner ist die zentrale Wissensbasis für das Projekt – für uns und f�
 | [projektmanagement.md](projektmanagement.md) | Team, Rollen, Aufteilung, Zeitplan, Meilensteine, Arbeitsweise |
 | [domaene.md](domaene.md) | Fachwissen D1–D3, Sonderfälle, Fachklassen, Akteure, Kreativ-Erweiterungen |
 | [modellierungsregeln.md](modellierungsregeln.md) | Namenskonventionen, Glossar, Diagramm-IDs, Tooling |
-| [notion-struktur.md](notion-struktur.md) | Aufbau der Notion-Doku (Teil der Abgabe) |
-| [ki-log.md](ki-log.md) | Lokales KI-Nutzungs-Log (wird nach Notion übertragen) |
+| [aufgaben.md](aufgaben.md) | **To-do-Liste pro Person: wer macht was bis wann** |
+| [entscheidungen.md](entscheidungen.md) | Annahmen & Design-Entscheidungen (Teil der Doku) |
+| [ki-log.md](ki-log.md) | KI-Nutzungs-Log (Teil der Doku) |
 | [tagebuch.md](tagebuch.md) | Projekttagebuch / Termine / Prof-Feedback |
 
 ## Ergebnis in einem Satz
 
 10–12 zusammenhängende UML-Diagramme (1 Klassendiagramm + je 3 Use-Case-, Aktivitäts- und Sequenzdiagramme) für D1–D3,
-eine kurze Notion-Projektdoku inkl. KI-Log und eine Abschlusspräsentation am 06.02.2027.
+eine kurze Projektdoku inkl. KI-Log (hier im Repo) und eine Abschlusspräsentation am 06.02.2027.
+
+## Projektdoku im Repo
+
+Die geforderte Projektdoku (15 % der Note) führen wir vorerst im Repo statt in Notion:
+
+| Lastenheft fordert | Wo bei uns |
+|---|---|
+| Modellannahmen, Design-Entscheidungen | [entscheidungen.md](entscheidungen.md) |
+| Zusätzliches Domänenwissen | [domaene.md](domaene.md) |
+| KI-Einsatz zur Erläuterung der Fachlichkeit | [ki-log.md](ki-log.md) |
+| Nachvollziehbarkeit, Vorgehen | [tagebuch.md](tagebuch.md), [aufgaben.md](aufgaben.md), Git-Historie |
+| Erläuterungstext je Modell, Bezug zwischen Modellen | `diagramme/` (eine `.md` je Diagramm) + Zuordnungstabelle in [projektmanagement.md](projektmanagement.md) |
+| Reflexion | zum Schluss in [tagebuch.md](tagebuch.md) |

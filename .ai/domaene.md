@@ -80,7 +80,7 @@ Status-Enumerationen: `KfzStatus {verfügbar, vermietet, inAufbereitung, inRepar
 `RegulierungsStatus {eingeleitet, gegengezeichnet, abgerechnet, abgeschlossen, eskaliert}`,
 `ReparaturStatus {geplant, inArbeit, abgeschlossen}`.
 
-Design-Fragen (in Notion als Entscheidung dokumentieren):
+Design-Fragen (als Entscheidung in [entscheidungen.md](entscheidungen.md) dokumentieren):
 - Werkstatt als eine Klasse mit Attribut `art` vs. Vererbung `InterneWerkstatt` / `ExterneWerkstatt`
 - Mitarbeiter mit Rollen-Attribut vs. Unterklassen
 - Checkliste als abstrakte Oberklasse von Aufbereitungscheckliste / Quick-Damage-Check-Karte
@@ -102,4 +102,4 @@ Design-Fragen (in Notion als Entscheidung dokumentieren):
 - Wie sieht eine Aufbereitungscheckliste in der Praxis aus?
 - Marktnahe Preise für Kfz-Typen und Ausstattungsoptionen (Abschnitt 4)
 
-Ergebnisse mit Quelle in Notion „Domänenwissen“ ablegen.
+Ergebnisse mit Quelle hier in dieser Datei ergänzen.
