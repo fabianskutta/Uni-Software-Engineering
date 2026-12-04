@@ -18,7 +18,7 @@
 
 ## Diagramm-IDs
 
-`KD` · `UC-D1..3` · `AD-D1..3` · `SD-D1..3` + Version, z. B. `AD-D2_v2`.
+`KD` · `UC-D1..3` · `AD-D1..3` · `SD-D1..3` · `UC-Uebersicht` – Dateien: `diagramme/D2/AD-D2.drawio.svg` + `AD-D2.md`.
 
 ## Glossar (verbindliche Begriffe)
 
@@ -49,5 +49,7 @@ Neue Begriffe erst hier eintragen, dann verwenden.
 
 ## Tooling
 
-- PlantUML (Empfehlung) – Quellen als `.puml` im Repo; Rendern via plantuml.com, VS-Code-Plugin oder draw.io-Import.
-- Einheitlicher Stil: gleiche `skinparam`-Einstellungen in allen Diagrammen (gemeinsame Include-Datei).
+- draw.io, Dateiformat `.drawio.svg` – Bearbeiten in VS Code (Extension *Draw.io Integration*) oder draw.io Desktop/app.diagrams.net. Details: [diagramme/README.md](../diagramme/README.md).
+- UML-Formen aus der draw.io-Bibliothek „UML“ verwenden (Akteur, Use Case, Lebenslinie, Aktivität …).
+- draw.io prüft keine UML-Syntax → Checkliste oben selbst durchgehen.
+- Einheitlicher Stil wie in der UC-Übersicht: Use Cases hellblau (`#dae8fc`, Rand `#6c8ebf`), Schrift Helvetica 13, Rest schwarz-weiß.

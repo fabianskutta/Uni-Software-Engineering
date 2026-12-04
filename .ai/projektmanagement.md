@@ -46,10 +46,9 @@ Optional (bis 12): Überblicks-Use-Case-Diagramm D1–D3, Zustandsdiagramm für 
 
 ## Arbeitsweise
 
-- **Tool**: PlantUML (Text → versionierbar im Git-Repo, KI kann es direkt erzeugen); Export als PNG/SVG für Doku und Präsentation.
-  Alternativ draw.io. Entscheidung im Tagebuch festhalten.
-- **Ablage**: Diagramm-Quellen im Repo (z. B. `diagramme/`), daneben je Diagramm eine `.md` mit Bild, Erläuterungstext, Annahmen, Sonderfällen, Bezug zu anderen Modellen und Änderungshistorie.
-- **Benennung**: Diagramm-IDs siehe Tabelle oben, Versionen `v1`, `v2`, … (alte Versionen behalten!).
+- **Tool**: draw.io, gespeichert als `.drawio.svg` (Bild + bearbeitbare Quelle in einer Datei), siehe [diagramme/README.md](../diagramme/README.md) und E03.
+- **Ablage**: `diagramme/<Anwendungsfall>/<ID>.drawio.svg`, daneben je Diagramm eine `.md` mit Bild, Erläuterungstext, Annahmen, Sonderfällen, Bezug zu anderen Modellen und Änderungshistorie.
+- **Benennung**: Diagramm-IDs siehe Tabelle oben, keine `_v2`-Kopien – alte Stände liegen in der Git-Historie, Änderungen in der Änderungshistorie der `.md` begründen.
 - **Aufgaben**: To-do-Liste pro Person in [aufgaben.md](aufgaben.md), erledigt = abhaken.
 - **KI**: Jede Nutzung kurz in [ki-log.md](ki-log.md) eintragen.
 - **Begriffe**: Nur Begriffe aus dem Glossar ([modellierungsregeln.md](modellierungsregeln.md)) verwenden; neue Begriffe dort zuerst eintragen.

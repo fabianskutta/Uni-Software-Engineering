@@ -27,7 +27,7 @@ Das Folgende sind unsere eigenen Ableitungen, nicht Vorgaben des Lastenhefts.
 - [ ] Zuordnungstabelle Use Case ↔ Aktivität ↔ Sequenz ↔ Klassen
 - [ ] Annahmen + Design-Entscheidungen mit Begründung und verworfenen Alternativen
 - [ ] KI-Log – auch wo die KI falsch lag und wir korrigiert haben
-- [ ] Versionshistorie der Diagramme (v1 → v2, warum)
+- [ ] Änderungshistorie in jeder Diagramm-`.md` (was, warum) + Git-Historie
 - [ ] Reflexion am Ende
 - [ ] **Kurz halten** – Lastenheft fordert „kurze“ Doku
 

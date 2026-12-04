@@ -25,7 +25,8 @@ Erledigt? Einfach `[ ]` → `[x]` setzen und committen. Neue Aufgaben bei der je
 ## Fabian – D2 + Glossar
 
 - [x] Projektkontext im Repo anlegen (`.ai/`) – 04.12.
-- [ ] Überblicks-Use-Case-Diagramm D1–D3 (Entwurf für den Prof) – 04.12.
+- [x] Überblicks-Use-Case-Diagramm D1–D3: KI-Entwurf v0 angelegt ([UC-Uebersicht](../diagramme/UC-Uebersicht/UC-Uebersicht.md)) – 04.12.
+- [ ] UC-Übersicht prüfen und offene Punkte klären – 11.12.
 - [ ] Recherche: Gutachten, wirtschaftlicher Totalschaden, interne vs. externe Werkstatt → [domaene.md](domaene.md) – 11.12.
 - [ ] UC-D2 Use-Case-Diagramm + Erläuterung – 18.12.
 - [ ] Glossar v1 mit allen abstimmen ([modellierungsregeln.md](modellierungsregeln.md)) – 18.12.
@@ -48,7 +49,8 @@ Erledigt? Einfach `[ ]` → `[x]` setzen und committen. Neue Aufgaben bei der je
 
 ## Alle zusammen
 
-- [ ] Tool festlegen (PlantUML vs. draw.io) → [entscheidungen.md](entscheidungen.md) – 04.12.
+- [x] Tool festlegen: draw.io als `.drawio.svg` (E03 in [entscheidungen.md](entscheidungen.md)) – 04.12.
+- [ ] VS-Code-Extension *Draw.io Integration* installieren, [diagramme/README.md](../diagramme/README.md) lesen – 04.12.
 - [ ] Kreative Erweiterungen auswählen (2–3) und begründen → [entscheidungen.md](entscheidungen.md) – 18.12.
 - [ ] Abgleich: Begriffe, Akteure, Klassen ↔ Sequenzen passen zusammen – 24.01.
 - [ ] Reflexion schreiben ([tagebuch.md](tagebuch.md)) – 31.01.
